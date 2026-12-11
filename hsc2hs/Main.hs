@@ -45,7 +45,7 @@ getDataFileName s = do here <- getCurrentDirectory
 #ifdef __GLASGOW_HASKELL__
 default_compiler = "ghc"
 #else
-default_compiler = "gcc"
+default_compiler = "cc"
 #endif
 
 #if defined(__GLASGOW_HASKELL__) && (__GLASGOW_HASKELL__ < 604)
